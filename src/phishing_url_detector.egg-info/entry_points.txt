@@ -1,0 +1,2 @@
+[console_scripts]
+phishing-url-detector = phishing_url_detector.cli:main
